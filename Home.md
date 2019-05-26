@@ -5,3 +5,5 @@ You are a reporter who is looking to write an article to expose the dangerous ex
 The park is now completely open, meaning you must move with caution but you are able to go almost anywhere. To make sure you don't encounter any dinosaurs you will have to check in with various control centers throughout the park to monitor the dinosaurs' locations or use specific trackers located on your person.
 
 Dinosaurs of a certain type are able to roam in areas that are a certain distance from their enclosures. Each dinosaur is vulnerable to specific items, if hostile at all. Their items can all be grabbed safely before reaching their enclosure. Some dinosaurs' items will just be trackers that alert you when they are near, others include something to camouflage yourself or a form of distracting the dino. Special areas contain information for your article, which are really just things to help you score points.
+
+For more information on the dinosaurs, items, and weapons, select the appropriate page from the sidebar.
