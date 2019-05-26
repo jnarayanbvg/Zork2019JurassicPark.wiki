@@ -6,4 +6,4 @@ The park is now completely open, meaning you must move with caution but you are 
 
 Dinosaurs of a certain type are able to roam in areas that are a certain distance from their enclosures. Each dinosaur is vulnerable to specific items, if hostile at all. Their items can all be grabbed safely before reaching their enclosure. Some dinosaurs' items will just be trackers that alert you when they are near, others include something to camouflage yourself or a form of distracting the dino. Special areas contain information for your article, which are really just things to help you score points.
 
-For more information on the dinosaurs, items, and weapons, select the appropriate page from the sidebar.
+For more information on the dinosaurs, items, and weapons, select the appropriate page.
