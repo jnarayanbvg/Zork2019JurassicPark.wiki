@@ -1,7 +1,7 @@
-**Trent**
+### **Trent:**
 
-**Justin**
+### **Justin:**
 
-**Mel**
+### **Mel:**
 
-**Zac**
+### **Zac:**
