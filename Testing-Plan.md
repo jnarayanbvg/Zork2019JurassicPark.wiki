@@ -1,0 +1,2 @@
+- Distribute parts of the map to a group of people
+- Have them test extensively
