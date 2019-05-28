@@ -1,2 +1,1 @@
-- Distribute parts of the map to a group of people
-- Have them test extensively
+In order to test our game for any form of error, it is necessary to put the program through thorough testing. To maximize the efficiency of this process we will use a divide and conquer method. We will divide the map into multiple parts and assign each part to a small group of people. They will then test their respective part extensively and report back to us with any bugs. 
