@@ -1,7 +1,7 @@
-Our zork game contains some special features that you may not find with other versions. These are the timer, the dinosaur AIs, the map size, and the intricacy of our map.
+Our version of the game Zork contains many special features that you may not find with other versions of this very popular game. These include a timer, Dinosaur AIs, the map size, and the intricacy of our map.
 
 ###  **Timer:**
-Our game features a 2 hour time restraint in which the player must achieve their goal before their time runs out. Obviously it's not 2 hours of actual playing time. Instead, each action is allotted a certain amount of time, for example, it takes 5 seconds to grab an item but 45 seconds to move to another room. Once the time runs out, the game is over and the player loses.
+Our game features a 2 hour time restraint in which the player must achieve their goal before their time runs out. Obviously, it's not 2 hours of actual playing time. Instead, each action is allotted a certain amount of time, for example, it takes 5 seconds to grab an item but 45 seconds to move to another room. Once the time runs out, the game is over and the player loses.
 
 ###  **Dinosaur AI:**
 One of our game's most distinct features is the presence of several different dinosaur NPCs, each with its own behaviours. Some are herbivorous and will not attack the player unless provoked while others will assault the player after a set amount of turns. Certain dinosaurs have weaknesses to certain items or tactics that are suggested by a document located in an easy-to-find spot early in any player's run. Each dinosaur has a chance to move after certain player actions, and they all have a different probability of noticing the player should the dinosaur be in the same room. More information about their behaviours and characteristics can be found on the Dinosaur page.
